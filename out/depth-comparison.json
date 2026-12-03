@@ -1,0 +1,32 @@
+[
+  {
+    "case": "case1",
+    "region": "all GT-valid pixels",
+    "gt_valid_pixels": 16320,
+    "depth_coverage_pct": 100.0,
+    "depth_rmse_m": 0.005307065322995186,
+    "depth_mae_m": 0.0007266998291015625,
+    "gt_depth_m": 6.239999771118164,
+    "predicted_depth_m": 6.239999771118164
+  },
+  {
+    "case": "case2",
+    "region": "all GT-valid pixels",
+    "gt_valid_pixels": 16320,
+    "depth_coverage_pct": 100.0,
+    "depth_rmse_m": 0.0035729133524000645,
+    "depth_mae_m": 0.00047380905016325414,
+    "gt_depth_m": 5.199999809265137,
+    "predicted_depth_m": 5.199999809265137
+  },
+  {
+    "case": "case3",
+    "region": "all GT-valid pixels",
+    "gt_valid_pixels": 16320,
+    "depth_coverage_pct": 100.0,
+    "depth_rmse_m": 0.008156890980899334,
+    "depth_mae_m": 0.0011003803228959441,
+    "gt_depth_m": 7.800000190734863,
+    "predicted_depth_m": 7.800000190734863
+  }
+]

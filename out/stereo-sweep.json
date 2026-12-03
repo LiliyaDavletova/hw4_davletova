@@ -1,0 +1,134 @@
+[
+  {
+    "case": "case1",
+    "num_disparities": 16,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.00855816496101822,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case1",
+    "num_disparities": 32,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.00855816496101822,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case1",
+    "num_disparities": 48,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 3.9215686274509802,
+    "rmse_px": null,
+    "coverage_pct": 96.07843137254902,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case1",
+    "num_disparities": 32,
+    "block_size": 9,
+    "P1": 1944,
+    "P2": 7776,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.0,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case2",
+    "num_disparities": 16,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.008302639551938393,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case2",
+    "num_disparities": 32,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.008288212712973177,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case2",
+    "num_disparities": 48,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 3.9215686274509802,
+    "rmse_px": null,
+    "coverage_pct": 96.07843137254902,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case2",
+    "num_disparities": 32,
+    "block_size": 9,
+    "P1": 1944,
+    "P2": 7776,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.0,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case3",
+    "num_disparities": 16,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.008259283435483194,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case3",
+    "num_disparities": 32,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.008431370322474626,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case3",
+    "num_disparities": 48,
+    "block_size": 5,
+    "P1": 600,
+    "P2": 2400,
+    "bad2_pct": 3.9215686274509802,
+    "rmse_px": null,
+    "coverage_pct": 96.07843137254902,
+    "valid_pixels": 16320
+  },
+  {
+    "case": "case3",
+    "num_disparities": 32,
+    "block_size": 9,
+    "P1": 1944,
+    "P2": 7776,
+    "bad2_pct": 0.0,
+    "rmse_px": 0.0,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  }
+]
